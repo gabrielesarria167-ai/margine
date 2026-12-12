@@ -100,7 +100,7 @@ main { position: relative; z-index: 1; }
 }
 .hand {
   position: absolute; z-index: 2;
-  left: 50%; bottom: -2vh;
+  left: 50%; bottom: 0;
   height: 92vh; height: 92svh; width: auto;
   aspect-ratio: 1080 / 1350;
   max-width: none;
@@ -109,6 +109,14 @@ main { position: relative; z-index: 1; }
   /* the forearm melts into the ground over its bottom 30% */
   -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 30%);
           mask-image: linear-gradient(to top, transparent 0%, #000 30%);
+}
+/* The hero stage runs past the screen by one headline line (plus a little), so
+   the fingertip still stops at the second line and the whole forearm sits
+   below the fold, coming into view as the hero scrolls away. */
+.hero__stage {
+  --hand-drop: calc(clamp(3.2rem, 10.3vw, 9.5rem) * 0.98);
+  height: calc(100vh + var(--hand-drop) + 2vh);
+  height: calc(100svh + var(--hand-drop) + 2vh);
 }
 
 /* --------------------------------------------------------- statement -- */
@@ -121,6 +129,8 @@ main { position: relative; z-index: 1; }
   line-height: 1.06;
   letter-spacing: -0.03em;
   max-width: 20ch;
+  margin-inline: auto;
+  text-align: center;
   text-wrap: balance;
 }
 .statement__line span { display: block; }
@@ -213,6 +223,7 @@ main { position: relative; z-index: 1; }
   .hero__copy { top: 7rem; padding-inline: 1.25rem; }
   .hero__title { font-size: 13.2vw; letter-spacing: -0.04em; max-width: none; }
   .hand { height: 66vh; height: 66svh; }
+  .hero__stage { --hand-drop: calc(13.2vw * 0.98); }
 
   .steps__stage {
     display: flex; flex-direction: column; justify-content: center; align-items: stretch; gap: 2rem;

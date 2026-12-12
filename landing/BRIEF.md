@@ -83,9 +83,10 @@ no hard cuts and no change of ground.
 | Hand | Pre-rendered Cycles sequence (72 frames, 1080 x 1350), centred, rises and holds |
 | Hand light | Emerges from the dark as it rises; ends on the darker, warmer tone Gabriele picked (preview frame 14 of 24: rim full, key 0.2, world 0.32) |
 | Hand bottom | Fades into the ground over the bottom 30% |
+| Hand framing | Gabriele's edit on the preview: the hero stage is one headline line taller than the screen, so the fingertip stops at the second line and the forearm starts below the fold |
 | Hero layout | C: huge headline behind the hand |
 | Headline | "Non tutto quello che hai è spendibile." |
-| Post-hero statement | "Tu registri le spese. Margine separa lo spendibile dal protetto." |
+| Post-hero statement | "Tu registri le spese. Margine separa lo spendibile dal protetto.", centred (Gabriele's edit on the preview) |
 | Peak | The hand reaches the top |
 | App pictures | Window frame (A) with the edge fade of B; dark screenshots |
 | Step transition | Fade out, fade in |
