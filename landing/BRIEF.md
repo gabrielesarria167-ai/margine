@@ -98,6 +98,7 @@ no hard cuts and no change of ground.
 | Phone hero | Headline in 3 lines above the fingertip, logo only in the header, smaller hand |
 | Phone close | Buttons greyed out and not clickable, with a short line explaining why (Gabriele's own answer) |
 | Hosting | Cloudflare Pages, no custom domain yet |
+| Hero hand | Kept as it is: the hand rises pointing up behind the headline. Round 9 sketched alternatives (hold, gesture, margin line, no hand, pixel hand, fingertip on the word, coin, cursor-follow, "rule number one", open hand catching a note); Gabriele kept the current hero |
 
 ## Feeling curve
 
