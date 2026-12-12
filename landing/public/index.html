@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Margine · Non tutto quello che hai è spendibile</title>
+<meta name="description" content="Margine è un'app per Mac e Windows che separa i soldi che puoi spendere da quelli che hai deciso di proteggere. I dati restano sul tuo computer.">
+<meta name="theme-color" content="#0B0D0C">
+<meta property="og:title" content="Margine">
+<meta property="og:description" content="Non tutto quello che hai è spendibile.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hand/000.webp" as="image">
+<link rel="stylesheet" href="assets/css/scrollcraft.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<!-- Signature move: the cursor leaves green pixels on the ground. Fixed, behind everything. -->
+<canvas class="trail" id="trail" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Margine, torna all'inizio"><img src="assets/img/logo.png" width="30" height="30" alt="">Margine</a>
+  <nav class="bar__get" aria-label="Scarica">
+    <a class="btn btn--sm" data-get="mac" href="https://github.com/gabrielesarria167-ai/margine/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-apple"/></svg>macOS</a>
+    <a class="btn btn--sm" data-get="win" href="https://github.com/gabrielesarria167-ai/margine/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-win"/></svg>Windows</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 1 · Hero. Pinned: the hand climbs out of the dark while the page holds, then waits. -->
+  <section class="hero" data-sc-act="pin" data-sc-span="2.6" id="hero">
+    <div data-sc-stage class="hero__stage">
+      <div class="hero__copy" data-sc-cue="0 1 0 0">
+        <h1 class="hero__title">Non tutto quello che hai è spendibile.</h1>
+      </div>
+      <canvas class="hand" id="hand" width="1080" height="1350" role="img" aria-label="Una mano con l'indice puntato verso l'alto"></canvas>
+    </div>
+  </section>
+
+  <!-- 2 · Statement. An ordinary section: one calm line after the loud open. -->
+  <section class="statement" data-sc-act="flow">
+    <div class="sc-wrap">
+      <p class="statement__line" data-sc-in data-sc-stagger="80">
+        <span>Tu registri le spese.</span>
+        <span>Margine separa lo spendibile dal protetto.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 3 · How it works. Pinned: one real screen at a time, each fading out before the next fades in. -->
+  <section class="steps" data-sc-act="pin" data-sc-span="4.6" id="come-funziona" aria-label="Come funziona">
+    <div data-sc-stage class="steps__stage">
+      <div class="steps__text">
+        <article class="step" data-sc-cue="0 0.25 0 0.18">
+          <h2>Vedi subito quanto puoi spendere.</h2>
+          <p>Il risparmio protetto resta fuori dal conto. Quello che vedi in grande è ciò che puoi usare davvero.</p>
+        </article>
+        <article class="step" data-sc-cue="0.27 0.5 0.18 0.18">
+          <h2>Registra una spesa in pochi secondi.</h2>
+          <p>Mentre scrivi l'importo, Margine ti dice quanto resta spendibile.</p>
+        </article>
+        <article class="step" data-sc-cue="0.52 0.75 0.18 0.18">
+          <h2>Il risparmio ha un obiettivo e una storia.</h2>
+          <p>Decidi quanto proteggere. Ogni obiettivo resta nello storico, con la data in cui l'hai raggiunto.</p>
+        </article>
+        <article class="step" data-sc-cue="0.77 1 0.18 0">
+          <h2>Capisci dove vanno i soldi.</h2>
+          <p>Da dove arrivano le entrate e dove finiscono le uscite, divise per categoria.</p>
+        </article>
+        <p class="steps__note">Dati di esempio</p>
+      </div>
+      <div class="window" aria-hidden="false">
+        <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="window__view">
+          <img class="shot" data-sc-cue="0 0.25 0 0.18" src="assets/img/app/1-dashboard.webp" width="1600" height="1025" alt="La dashboard di Margine: denaro spendibile 977,41 euro in grande, 500 euro protetti nella fascia in alto.">
+          <img class="shot" data-sc-cue="0.27 0.5 0.18 0.18" src="assets/img/app/2-spesa.webp" width="1600" height="1025" loading="lazy" alt="Il modulo Nuova spesa: con 12,50 euro inseriti, Margine indica che restano 964,91 euro spendibili.">
+          <img class="shot" data-sc-cue="0.52 0.75 0.18 0.18" src="assets/img/app/3-risparmi.webp" width="1600" height="1025" loading="lazy" alt="La pagina Risparmi: risparmio protetto di 500 euro e lo storico degli obiettivi da 300, 400 e 500 euro.">
+          <img class="shot" data-sc-cue="0.77 1 0.18 0" src="assets/img/app/4-pies.webp" width="1600" height="1025" loading="lazy" alt="Due grafici a torta: da dove arrivano le entrate, soprattutto Lavoro, e dove vanno le uscite, soprattutto Casa.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Close. Last element on the page. -->
+  <section class="close" data-sc-act="flow" id="scarica">
+    <div class="close__inner" data-sc-in data-sc-stagger="70">
+      <h2 class="close__title">Scarica Margine.</h2>
+      <div class="close__get">
+        <a class="btn" data-get="mac" href="https://github.com/gabrielesarria167-ai/margine/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-apple"/></svg>Scarica per macOS</a>
+        <a class="btn" data-get="win" href="https://github.com/gabrielesarria167-ai/margine/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-win"/></svg>Scarica per Windows</a>
+      </div>
+      <p class="close__note close__note--desk">macOS su Apple Silicon. App non firmata: al primo avvio, clic destro e Apri.</p>
+      <p class="close__note close__note--phone">Margine è un'app per computer. Apri questa pagina da un Mac o da un PC Windows per scaricarla.</p>
+    </div>
+    <footer class="foot">
+      <span>Margine</span>
+      <a href="privacy.html">Privacy</a>
+    </footer>
+  </section>
+
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Apple mark: Simple Icons, CC0. Windows mark: four squares, drawn here. -->
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+  <symbol id="i-win" viewBox="0 0 24 24"><rect x="2" y="2" width="9.5" height="9.5"/><rect x="12.5" y="2" width="9.5" height="9.5"/><rect x="2" y="12.5" width="9.5" height="9.5"/><rect x="12.5" y="12.5" width="9.5" height="9.5"/></symbol>
+</svg>
+
+<script src="assets/js/scrollcraft.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
